@@ -20,8 +20,3 @@ I work mainly in C++ and Python.
 - Hudson River Trading Algo Arena - We reverse-engineered a simulated market to forecast ten-bar market-adjusted returns. Headlines drove a ten-bar price drift, and one company’s news had roughly five times the impact of the others. We used Bayesian inference to identify that company in each session. Our team achieved an annualized Sharpe ratio of 3.679.
 
 - Optiver ETH Mini Hack - We built a trading bot to exploit hidden relationships among eight stocks on Optibook, a simulated exchange. I identified cointegrated pairs, estimated hedge ratios and assessed whether the resulting spreads would revert enough to cover trading costs.
-
-## Repositories
-
-- [Project Euler in C++](https://github.com/Ritwik-Majumdar/project-euler-cpp) — a home for my own solutions to selected problems. I'm adding the solutions after reviewing them.
-
