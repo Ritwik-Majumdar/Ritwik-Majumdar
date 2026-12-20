@@ -1,8 +1,7 @@
 # Ritwik Majumdar
 
-I'm studying Computational Science and Engineering at ETH Zürich and am interested in math, programming, and quantitative trading/research.
-
-I work mainly in C++ and am learning Python and numerical computing. 
+I'm studying Computational Science and Engineering at ETH Zürich. I'm interested in math and enjoy exploring and solving problems computationally. 
+I work mainly in C++ and Python. 
 
 ## Repositories
 
